@@ -1,0 +1,3 @@
+# CODEOWNERS тела «domovoy» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
